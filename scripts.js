@@ -9,7 +9,7 @@ function handleClick() {
 async function getData(url) {
     try {
         const data = await fetch(`${url}/products`)
-        if(!data.response){
+        if(!data.status){
             throw new Error;
         }
         return data.json();
